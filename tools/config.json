@@ -1,0 +1,33 @@
+{
+ "n": 5721,
+ "name": "Oral History Organizer",
+ "function": "oral history organizer with cards, collections, records and shared responsibilities",
+ "palette": "#bdb2ff",
+ "layout": "archive",
+ "port": 57210,
+ "defaults": [
+  24.0,
+  6.0,
+  2.0,
+  10.0
+ ],
+ "result": [
+  18.0,
+  1.8,
+  24.0,
+  25.0
+ ],
+ "inputs": [
+  "Items to organize (oral history interviews)",
+  "Already organized",
+  "Organized per week",
+  "Weeks available"
+ ],
+ "outputs": [
+  "Still to organize",
+  "Needed per week",
+  "Projected organized",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"50\" y=\"18\" width=\"20\" height=\"44\" rx=\"10\" fill=\"none\" stroke=\"#bdb2ff\" stroke-width=\"6\"/><path d=\"M36 52 q0 26 24 26 q24 0 24-26 M60 78 v20 M42 98 h36\" fill=\"none\" stroke=\"#bdb2ff\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M26 40 q-6 12 0 24 M94 40 q6 12 0 24\" fill=\"none\" stroke=\"#bdb2ff\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
