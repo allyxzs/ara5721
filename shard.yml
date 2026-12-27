@@ -1,0 +1,10 @@
+name: ara5721
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Oral History Organizer — oral history organizer with cards, collections, records and shared responsibilities (ARA 5721, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5721:
+    main: src/main.cr
